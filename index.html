@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fortune Teller</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <div class="header">
+      <h1>🔮 Fortune Teller</h1>
+      <span style="color:#6b7280;font-size:13px;">Ja/nee-vragen</span>
+    </div>
+
+    <!-- Scherm 1: vraag invoeren -->
+    <div id="startPanel" class="panel active">
+      <label for="vraagInput">Stel je vraag (ja/nee):</label>
+      <input id="vraagInput" type="text" placeholder="Bijv. Krijg ik vandaag goed nieuws?" />
+
+      <div class="row">
+        <button id="voorspelBtn" class="primary">Ontdek mijn toekomst</button>
+      </div>
+
+      <div id="warning" class="warning">
+        Vul eerst een geldige vraag in (minstens 2 tekens).
+      </div>
+
+      <p class="footerTip">Tip: stel een duidelijke ja/nee-vraag.</p>
+    </div>
+
+    <!-- Scherm 2: resultaat -->
+    <div id="resultPanel" class="panel">
+      <div id="resultBox" class="resultBox neutraal">
+        <p id="toonVraag" class="vraag"></p>
+        <p id="toonAntwoord" class="antwoord"></p>
+      </div>
+
+      <div class="row">
+        <button id="opnieuwBtn" class="ghost">Opnieuw beginnen</button>
+      </div>
+    </div>
+  </div>
+  <script src="script.js" defer></script>
+</body>
+</html>

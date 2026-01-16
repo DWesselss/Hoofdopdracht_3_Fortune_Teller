@@ -1,0 +1,151 @@
+    body{
+      font-family: Arial, sans-serif;
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #f6f7fb;
+      padding: 20px;
+    }
+
+    .app{
+      width: min(720px, 100%);
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.08);
+      overflow: hidden;
+    }
+
+    .header{
+      padding: 18px 20px;
+      border-bottom: 1px solid #eee;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .header h1{
+      font-size: 18px;
+      margin: 0;
+    }
+
+    .panel{
+      padding: 20px;
+      display: none;
+      opacity: 0;
+      transform: translateY(10px);
+      transition: opacity .25s ease, transform .25s ease;
+    }
+
+    .panel.active{
+      display: block;
+    }
+
+    .panel.show{
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    label{
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+
+    input{
+      width: 100%;
+      padding: 12px;
+      font-size: 16px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      outline: none;
+    }
+    input:focus{
+      border-color: #999;
+    }
+
+    .row{
+      margin-top: 12px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    button{
+      padding: 12px 14px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .primary{
+      background: #111827;
+      color: white;
+    }
+
+    .ghost{
+      background: #eef2ff;
+      color: #111827;
+    }
+
+    .warning{
+      margin-top: 10px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: #fff7ed;
+      border: 1px solid #fed7aa;
+      color: #9a3412;
+      display: none;
+    }
+
+    .resultBox{
+      margin-top: 14px;
+      border-radius: 14px;
+      padding: 14px;
+      border: 1px solid #eee;
+      background: #fafafa;
+    }
+
+    .vraag{
+      margin: 0 0 10px 0;
+      color: #374151;
+    }
+
+    .antwoord{
+      margin: 0;
+      font-size: 20px;
+      font-weight: 700;
+    }
+
+    /* Bonus: toon-kleuren */
+    .positief{
+      border-color: #bbf7d0;
+      background: #f0fdf4;
+    }
+    .positief .antwoord{
+      color: #166534;
+    }
+
+    .negatief{
+      border-color: #fecaca;
+      background: #fef2f2;
+    }
+    .negatief .antwoord{
+      color: #991b1b;
+    }
+
+    .neutraal{
+      border-color: #bfdbfe;
+      background: #eff6ff;
+    }
+    .neutraal .antwoord{
+      color: #1d4ed8;
+    }
+
+    .footerTip{
+      color: #6b7280;
+      font-size: 13px;
+      margin: 10px 0 0 0;
+    }
